@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samay Gala portfolio</title>
+<meta name="description" content="Showreel and 22 brand films by Samay Gala, video editor and motion designer in Mumbai.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Samay Gala, video editor and motion designer">
+<meta property="og:description" content="Showreel and 22 brand films.">
+<meta property="og:url" content="https://scantyexpert.github.io/">
+<meta property="og:image" content="https://scantyexpert.github.io/img/showreel.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;background:#0f0f10}
+body{margin:0 auto;max-width:1400px;padding:0 max(3.2vw,16px);color-scheme:dark;background:#0f0f10;color:#fff;font:16px/1.45 'Instrument Sans','Helvetica Neue',Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+.tri{display:block;width:0;height:0;border:solid transparent;border-width:7px 0 7px 12px;border-left-color:currentColor;flex:none}
+
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;padding:28px 0 22px}
+h1{font-size:clamp(34px,3.6vw,52px);line-height:1.05;font-weight:600;letter-spacing:-.03em}
+header p{font-size:clamp(18px,1.5vw,21px);color:#c9c9cc}
+header a{margin-left:auto;font-size:18px;text-underline-offset:5px;text-decoration-thickness:1px;padding:8px 0}
+
+.reel{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+.reel video{position:absolute;inset:0;width:100%;height:100%;display:block}
+#go{position:absolute;inset:0;width:100%;display:grid;place-items:center}
+#go b{display:flex;align-items:center;gap:14px;background:#fff;color:#0f0f10;font-weight:600;font-size:18px;border-radius:99px;min-height:60px;padding:0 30px 0 26px;transition:transform .2s}
+#go:hover b{transform:scale(1.05)}
+
+#work{margin-top:clamp(16px,2.4vw,36px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(10px,1.5vw,22px)}
+.film{display:block;align-self:start;width:100%;scroll-margin-top:24px}
+.shot{position:relative;display:block;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#1c1c1e}
+.shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot i{position:absolute;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:#fff;color:#0f0f10;display:grid;place-items:center;padding-left:3px;transition:transform .2s}
+.film:hover i{transform:scale(1.14)}
+.cap{display:block;padding-top:12px;font-weight:600;font-size:18px;line-height:1.3}
+
+#contact{grid-column:span 2;align-self:start;padding:0 0 0 clamp(0px,2vw,32px);display:flex;flex-direction:column;gap:20px}
+#contact h2{font-size:clamp(32px,3.4vw,48px);line-height:1.05;font-weight:600;letter-spacing:-.03em}
+#reach{font-size:clamp(20px,1.7vw,24px);line-height:1.35}
+#reach a{display:block;padding:5px 0;overflow-wrap:anywhere;text-underline-offset:5px;text-decoration-thickness:1px}
+#contact .small{color:#b9b9bd;max-width:52ch}
+footer{height:clamp(48px,6vw,88px)}
+
+dialog{border:0;padding:0;margin:auto;width:min(980px,100vw);max-width:none;max-height:100dvh;background:#1a1a1c;color:#fff;border-radius:12px;overflow:auto}
+dialog::backdrop{background:#000d}
+.view{display:grid;grid-template-columns:auto minmax(0,1fr)}
+.v{position:relative;height:min(90dvh,860px);aspect-ratio:9/16;background:#000}
+.v video{display:block;width:100%;height:100%;object-fit:contain}
+#load{position:absolute;inset:auto 0 45%;text-align:center}
+.d{display:flex;flex-direction:column;gap:14px;padding:24px 28px 28px}
+.d h2{font-size:clamp(26px,2.6vw,36px);line-height:1.1;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+#fm{color:#b9b9bd}
+.btn{min-height:46px;border:1px solid #fff8;border-radius:99px;padding:0 20px;font-weight:500}
+.btn:hover{background:#fff;color:#0f0f10}
+#close{align-self:flex-end}
+.nav{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+@media(max-width:980px){#work{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){
+ header{padding:20px 0 16px}
+ header a{margin:0}
+ header p{flex-basis:100%;order:3}
+ h1{margin-right:auto}
+ .reel{margin-inline:-16px;border-radius:0}
+ #go b{min-height:52px;font-size:17px;padding:0 24px 0 20px}
+ #work{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cap{font-size:17px}
+ #contact{padding:20px 0 0}
+ dialog{border-radius:0;height:100dvh}
+ .view{display:flex;flex-direction:column;min-height:100%}
+ .v{width:100%;height:auto;aspect-ratio:auto;flex:none}
+ .v video{height:66dvh}
+ .d{flex:1;padding:14px 16px 20px;gap:8px}
+ #close{position:absolute;top:10px;right:10px;z-index:2;background:#000c}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <h1>Samay Gala</h1>
+ <p>Video editor and motion designer in Mumbai</p>
+ <a href="#contact">Contact</a>
+</header>
+<main>
+ <div class="reel">
+  <video id="tease" muted loop playsinline preload="none" poster="loops/showreel.jpg" data-src="loops/showreel.mp4" aria-hidden="true" tabindex="-1"></video>
+  <video id="reel" playsinline preload="none" hidden aria-label="Showreel, 1 minute 4 seconds"></video>
+  <button type="button" id="go"><b><span class="tri"></span><span>Play showreel, 1:04</span></b></button>
+ </div>
+ <div id="work">
+  <section id="contact">
+   <h2>Contact</h2>
+   <div id="reach"><p>To talk about a role or a project, reply to the message this link came in.</p></div>
+   <p class="small">I work in Premiere Pro, After Effects and Photoshop. These films were made for the brands shown, most of them at an agency. Films that use AI-generated footage say so when you open them.</p>
+  </section>
+ </div>
+</main>
+<footer></footer>
+
+<dialog id="player" aria-labelledby="ft"><div class="view">
+ <div class="v"><video id="film" controls playsinline></video><div id="load" role="status"></div></div>
+ <div class="d">
+  <button type="button" class="btn" id="close">Close</button>
+  <h2 id="ft"></h2><p id="fm"></p>
+  <div class="nav"><button type="button" class="btn" id="prev">Previous</button><button type="button" class="btn" id="next">Next film</button><span id="fc"></span></div>
+ </div>
+</div></dialog>
+
+<script>
+{
+// Add contact details here, for example ['Email','name@mail.com','mailto:name@mail.com']
+const CONTACT=[];
+const E='Video editing, motion graphics',A='Premiere Pro, After Effects, Photoshop';
+const AI='Some shots use AI-generated footage.';
+// films: [file, title, length, note]
+const P=[
+{id:'laxmi',name:'Laxmi',line:'Three reels for the Indian grocery brand: a festive recipe, a Thanksgiving idea and a night at Times Square.',role:E,tools:A,films:[
+ ['Laxmi_Diwali_Delights_Chef_Kunal_Kapur','Diwali Delights with Chef Kunal Kapur, episode 4','0:52','A full recipe in 52 seconds, cut so you can still follow every step.'],
+ ['Laxmi_Thanksgiving_Playlist','A Thanksgiving feast you press play on','0:27','Every dish is a track on a music player. A finger taps play and skip, and the next dish spins in.'],
+ ['Laxmi_Times_Square','Laxmi at Times Square, New York','0:39','A billboard takeover, cut from street footage into a 39-second story.']]},
+{id:'shm',name:'SHM',line:'Maritime engineering, turned into something people will watch on a phone.',role:E,tools:A,films:[
+ ['SHM_SeaNav','SeaNav: a sixth sense for ships','0:42','Weather patterns, vessel traffic and ship movements become simple moving graphics.'],
+ ['SHM_Why_Propellers_Are_Shaped','Why are propellers shaped like that?','0:34','A short lesson with a blueprint-style drawing that builds step by step.'],
+ ['SHM_Shipyard_Knock_Knock','Knock knock, it’s the shipyard','0:16','The shipyard crew knock on the screen and say hello.']]},
+{id:'radisson-blu',name:'Radisson Blu Karjat',line:'Three reels for the resort, each built on one simple idea.',role:E,tools:A,ai:AI,films:[
+ ['Radisson_Monsoon_POV','A monsoon walk through the resort','0:30','The whole resort seen from under your own umbrella, ending with chai and pakoras.'],
+ ['Radisson_Wedding','One resort, four wedding moments','0:23','A small photo strip at the top moves along with the story.'],
+ ['Radisson_10_Years','Ten years of hospitality','0:24','Ten years counted up over the resort, then a grid that opens room by room.']]},
+{id:'garnier',name:'Garnier',line:'Five cities, crowds, sampling and creator posts, cut into one fast story.',role:E,tools:A,films:[
+ ['Garnier_Fresh_And_Bright_Tour','The Fresh & Bright truck tour','0:35','Hard cuts, spin moves and big captions carry the numbers without slowing the film down.']]},
+{id:'ramtons',name:'Ramtons',line:'Sad clothes go in, happy clothes come out.',role:E,tools:A,films:[
+ ['Ramtons_Taking_The_Sad_Out_Of_Laundry','Taking the sad out of laundry day','0:21','A product film for a washing machine. The clothes are the characters, so the demo is also the joke.']]},
+{id:'yuvraj-singh',name:'Yuvraj Singh for Prolithic',line:'A cricket legend announced as assistant and batting coach of Delhi Capitals.',role:'Video editing',tools:'Premiere Pro',films:[
+ ['Prolithic_Yuvraj_Singh_New_Chapter','A new chapter','0:18','It holds back the face. Skin, breath and silhouette come first, then a flash of his career, then he turns to camera.']]},
+{id:'everest',name:'Everest',line:'Short food films that start with appetite and end on the pack.',role:E,tools:A,ai:AI,films:[
+ ['Everest_Thali','The secret to a delicious thali','0:10','A thali builds itself dish by dish, then the garam masala lands.'],
+ ['Everest_Saffron_Modak','Saffron modak for Ganeshotsav','0:14','Steaming modaks, a pinch of saffron and a festival message in Hindi.'],
+ ['Everest_Monsoon_Cravings','Monsoon cravings, sound on','0:20','Rain, soup, corn and pakoras, led by sound. Best with headphones.']]},
+{id:'gits',name:'Gits',line:'Two festival films where the sweet itself becomes the picture.',role:E,tools:A,films:[
+ ['Gits_Childrens_Day','Children’s Day storybook','0:16','A child’s drawing book where jalebis become flowers and gulab jamuns become bicycle wheels.'],
+ ['Gits_Dhanteras','A sweeter Dhanteras','0:15','Kaju katli laid piece by piece into a Dhanteras flower.']]},
+{id:'ecu-worldwide',name:'ECU Worldwide',line:'Two year-end films for a global logistics company.',role:'Motion graphics, video editing',tools:'After Effects, Premiere Pro, Photoshop, HTML motion graphics (2026 Wrapped)',films:[
+ ['ECU_Wrapped_2026','2026 Wrapped','1:13','A full year of company news, animated at 60 frames per second.'],
+ ['ECU_Christmas','The container Christmas tree','0:21','Santa flies over a snowy city and lands at a tree made of shipping containers.']]},
+{id:'one-take-reveals',name:'Contech and Bluegrass',line:'Two films that each make their point in one unbroken camera move.',role:E,tools:A,ai:'The Bluegrass film uses AI-generated footage.',films:[
+ ['Contech_Nhava_Sheva_To_Sohar','Nhava Sheva to Sohar in one move','0:20','For Contech Logistics. A ship leaves Mumbai’s skyline and reaches Sohar without a visible cut.','Contech'],
+ ['Bluegrass_New_Year_Key','Unlock the new year','0:13','For Bluegrass Residences. A key turns in a calendar page and the camera goes through the keyhole.','Bluegrass']]},
+{id:'streetowl',name:'Streetowl',line:'One location, one hooded figure, prints flying through the frame.',role:'Video editing',tools:'Premiere Pro',films:[
+ ['Streetowl_Drop_Teaser','Drop teaser, 01.03.26','0:10','A teaser for a streetwear drop, cut at 60 frames per second. The logo only arrives at the end.']]}
+];
+
+const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;');
+const all=[];P.forEach(p=>p.films.forEach((f,i)=>all.push({p,f,brand:f[4]||p.name,id:f[4]?f[4].toLowerCase():i?'':p.id})));
+const meta=p=>`Role: ${p.role}<br>Tools: ${p.tools}${p.ai?'<br>'+p.ai:''}`;
+$('contact').insertAdjacentHTML('beforebegin',all.map((a,i)=>`<button type="button" class="film" aria-label="Play ${esc(a.brand)}: ${esc(a.f[1])}" data-i="${i}"${a.id?` id="${a.id}"`:''}><span class="shot"><video muted loop playsinline preload="none" poster="loops/${a.f[0]}.jpg" data-src="loops/${a.f[0]}.mp4" aria-hidden="true" tabindex="-1"></video><i><span class="tri"></span></i></span><span class="cap">${esc(a.brand)}</span></button>`).join(''));
+if(CONTACT.length)$('reach').innerHTML=CONTACT.map(c=>`<a href="${c[2]}">${c[1]}</a>`).join('');
+
+// If the browser can't stream a file, fetch it whole and play that copy.
+const saved={};
+async function whole(v,url,say){
+ if(!saved[url]){
+  const r=await fetch(url);if(!r.ok)throw 0;
+  const size=+r.headers.get('content-length'),rd=r.body.getReader(),parts=[];let got=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;say(size?`Loading ${Math.min(99,Math.round(got/size*100))}%`:`Loading ${(got/1e6).toFixed(1)} MB`)}
+  saved[url]=URL.createObjectURL(new Blob(parts,{type:'video/mp4'}));
+ }
+ say('');if(v.dataset.url!==url)return;
+ v.src=saved[url];v.play().catch(()=>{});
+}
+function rescue(v,say){v.addEventListener('error',()=>{const u=v.dataset.url;if(!u||v.src.startsWith('blob:'))return;say('Loading');whole(v,u,say).catch(()=>say('This film did not load. Please check your connection and try again.'))})}
+
+const reel=$('reel'),tease=$('tease'),go=$('go'),film=$('film'),dlg=$('player');
+
+// Small silent previews play only while they are on screen
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,seen=new Set();
+const run=v=>{if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})};
+if(!calm){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){seen.add(v);if(!dlg.open)run(v)}else{seen.delete(v);v.pause()}}),{threshold:.15});document.querySelectorAll('[data-src]').forEach(v=>io.observe(v))}
+
+// Showreel
+const words=go.querySelector('b span:last-child'),label=words.textContent,REEL='films/Samay_Gala_Showreel.mp4';
+reel.dataset.url=REEL;
+rescue(reel,s=>{if(go.hidden&&!s)return;go.hidden=!s;words.textContent=s||label});
+go.addEventListener('click',()=>{go.hidden=true;reel.hidden=false;reel.controls=true;if(!reel.src){reel.poster='loops/showreel.jpg';reel.src=REEL}reel.play().catch(()=>{});tease.pause();tease.hidden=true});
+reel.addEventListener('ended',()=>{go.hidden=false;reel.hidden=true;tease.hidden=false});
+
+// Player
+let at=0,pushed=false;
+rescue(film,s=>{$('load').textContent=s});
+function show(i){
+ at=(i+all.length)%all.length;const{p,f}=all[at],url='films/'+f[0]+'.mp4';
+ reel.pause();
+ $('ft').textContent=all[at].brand;$('fm').innerHTML=meta(p);$('fc').textContent=`${at+1} of ${all.length}`;
+ $('load').textContent='';film.poster='img/'+f[0]+'.jpg';film.dataset.url=url;film.src=saved[url]||url;
+ if(!dlg.open){dlg.showModal();seen.forEach(v=>v.pause());try{history.pushState({film:1},'');pushed=true}catch(e){}}
+ film.play().catch(()=>{});
+}
+const shut=()=>{if(dlg.open)dlg.close()};
+dlg.addEventListener('close',()=>{film.pause();film.dataset.url='';film.removeAttribute('src');film.load();seen.forEach(run);if(pushed){pushed=false;history.back()}});
+addEventListener('popstate',()=>{pushed=false;shut()});
+try{history.scrollRestoration='manual';if(history.state)history.replaceState(null,'')}catch(e){}
+$('work').addEventListener('click',e=>{const b=e.target.closest('.film');if(b)show(+b.dataset.i)});
+$('close').addEventListener('click',shut);
+$('next').addEventListener('click',()=>show(at+1));
+$('prev').addEventListener('click',()=>show(at-1));
+dlg.addEventListener('click',e=>{if(e.target===dlg)shut()});
+dlg.addEventListener('keydown',e=>{if(e.target===film)return;if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)});
+}
+</script>
+</body>
+</html>
